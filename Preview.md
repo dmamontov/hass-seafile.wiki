@@ -1,0 +1,1 @@
+![](https://github.com/dmamontov/hass-seafile/blob/main/images/media.png)
