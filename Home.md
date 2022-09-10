@@ -11,6 +11,7 @@ The component adds the ability to view `media files` directly from HASS and also
 
 - [Install](wiki/Install)
 - [Config](wiki/Config)
+- [Conversion](wiki/Conversion)
 - [Entities](wiki/Entities)
 - [Diagnostics](wiki/Diagnostics)
 - [Preview](wiki/Preview)
